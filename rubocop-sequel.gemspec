@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+require_relative 'lib/rubocop/sequel/version'
+
 Gem::Specification.new do |gem|
   gem.authors       = ['Timothée Peignier']
   gem.email         = ['timothee.peignier@tryphon.org']
@@ -12,7 +14,7 @@ Gem::Specification.new do |gem|
   gem.executables   = gem.files.grep(%r{^bin/}).map { |f| File.basename(f) }
   gem.name          = 'rubocop-sequel'
   gem.require_paths = ['lib']
-  gem.version       = '0.4.1'
+  gem.version       = RuboCop::Sequel::Version::STRING
   gem.metadata['rubygems_mfa_required'] = 'true'
   gem.metadata['default_lint_roller_plugin'] = 'RuboCop::Sequel::Plugin'
 
